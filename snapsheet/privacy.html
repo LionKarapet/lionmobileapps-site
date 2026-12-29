@@ -54,7 +54,7 @@
   <p><strong>In short</strong></p>
   <ul>
     <li>We collect the receipts you add, the expense data taken from them, and identifiers needed to run your account.</li>
-    <li>Receipt images are sent to a third-party AI service so their text can be read.</li>
+    <li>Receipt images are sent to Anthropic, our AI provider, so their text can be read.</li>
     <li>We do not sell your personal information or use your receipts for advertising.</li>
     <li>You can permanently delete your account and all receipt data in the app's Settings screen.</li>
   </ul>
@@ -87,8 +87,8 @@
 <p>We share information with the providers below only as needed to run SnapSheet. We require them to protect it to a standard consistent with this policy.</p>
 <h3>Supabase</h3>
 <p>Provides our database, authentication, and private, encrypted image storage. Supabase holds your account identifiers, receipt images and expense data. See the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</p>
-<h3>AI Vision API</h3>
-<p>A third-party AI service that receives your receipt image, reads its text and returns the expense data. The image is sent for temporary processing to provide this feature, not for long-term storage. You can email us to ask which AI provider we currently use.</p>
+<h3>Anthropic (AI receipt reading)</h3>
+<p>Provides the Claude AI service that receives your receipt image, reads its text and returns the expense data. We do not send your account identifier with the image. Anthropic normally deletes the image and the result within 30 days, but may keep them longer to enforce its usage policy or comply with the law. Under its commercial terms, Anthropic may not use them to train its AI models. See the <a href="https://www.anthropic.com/privacy">Anthropic Privacy Policy</a>.</p>
 <h3>RevenueCat</h3>
 <p>Manages subscriptions and verifies purchases. RevenueCat receives an app user identifier, purchase history and basic device information. It does not receive your receipt images or expense data. See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
 <h3>Apple and Google</h3>
@@ -97,7 +97,7 @@
 <p>We may also disclose information if the law requires it, to protect people's rights or safety, or as part of a merger or sale of the business, in which case this policy will continue to apply to your information. When you export or share a file, it goes wherever you choose to send it.</p>
 
 <h2>4. Data retention</h2>
-<p>We keep your receipt images, expense data and account identifiers while your account is active, or until you delete them. When you delete your account, we permanently delete this data from our active systems. Residual copies may remain in secure backups for a limited time until those backups are overwritten.</p>
+<p>We keep your receipt images, expense data and account identifiers while your account is active, or until you delete them. When you delete your account, we permanently delete this data from our active systems. Residual copies may remain in secure backups for a limited time until those backups are overwritten. Copies held by Anthropic are deleted on the schedule described in section 3.</p>
 <p>We may keep limited records, such as transaction records or support emails, where needed for legal, tax, fraud-prevention or dispute purposes. Apple, Google and RevenueCat may keep purchase records under their own policies.</p>
 
 <h2 id="delete-account">5. Deleting your account and data</h2>
