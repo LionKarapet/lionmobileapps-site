@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lion Mobile Apps | Makers of SnapSheet</title>
+<meta name="description" content="Lion Mobile Apps is the studio behind SnapSheet, the AI-powered receipt scanner that turns paper receipts into Excel and CSV expense sheets.">
+<meta name="theme-color" content="#FAFAF9">
+<link rel="canonical" href="https://lionmobileapps.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lion Mobile Apps | Makers of SnapSheet">
+<meta property="og:description" content="Turn paper receipts into structured Excel and CSV expense sheets.">
+<meta property="og:url" content="https://lionmobileapps.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310B981'/%3E%3Cpath d='M11 8v16h11' fill='none' stroke='%230F172A' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+  :root { --ink:#0F172A; --muted:#475569; --line:#E2E8F0; --paper:#FAFAF9; --green:#10B981; --green-text:#047857; --tint:#ECFDF5; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  a { color:var(--green-text); text-underline-offset:3px; }
+  a:focus-visible { outline:3px solid var(--green); outline-offset:3px; border-radius:4px; }
+  .wrap { width:100%; max-width:1080px; margin:0 auto; padding:0 24px; }
+  header .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:4px 24px; padding-top:18px; padding-bottom:18px; }
+  .brand { color:var(--ink); font-weight:700; text-decoration:none; padding:8px 0; }
+  nav { display:flex; gap:24px; }
+  nav a { color:var(--muted); text-decoration:none; padding:8px 0; font-size:16px; }
+  nav a:hover { color:var(--ink); }
+  h1,h2,h3 { line-height:1.15; letter-spacing:-.02em; text-wrap:balance; margin:0; }
+  h1 { font-size:clamp(2.2rem,5.4vw,3.5rem); }
+  h2 { font-size:clamp(1.6rem,3.4vw,2.1rem); }
+  h3 { font-size:1.15rem; letter-spacing:-.01em; }
+  p { margin:0; }
+  .hero { padding:56px 0 72px; }
+  .intro { max-width:720px; }
+  .intro p { margin-top:20px; font-size:1.18rem; color:var(--muted); max-width:60ch; }
+  .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; margin-top:28px; }
+  .button { display:inline-block; background:var(--green); color:var(--ink); font-weight:650; text-decoration:none; padding:13px 22px; border-radius:10px; }
+  .button:hover { background:#34D399; }
+
+  .demo { display:grid; grid-template-columns:250px minmax(0,1fr); gap:40px; align-items:center; margin-top:56px; }
+  .receipt { background:#fff; padding:24px 20px 34px; font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; transform:rotate(-2deg);
+    clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px)); }
+  .shadow { filter:drop-shadow(0 8px 14px rgba(15,23,42,.14)); }
+  .receipt b { display:block; text-align:center; }
+  .receipt .date { display:block; text-align:center; color:var(--muted); margin-bottom:12px; }
+  .receipt .row { display:flex; justify-content:space-between; }
+  .receipt .sum { border-top:1px dashed #94A3B8; margin-top:10px; padding-top:10px; }
+  .receipt .total { font-weight:700; }
+  .sheet { background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .sheet table { width:100%; border-collapse:collapse; font-size:15px; font-variant-numeric:tabular-nums; }
+  .sheet caption { text-align:left; padding:12px 16px; font-weight:650; background:var(--tint); border-bottom:1px solid var(--line); }
+  .sheet th,.sheet td { text-align:left; padding:11px 16px; border-top:1px solid var(--line); }
+  .sheet thead th { border-top:0; color:var(--muted); font-weight:600; font-size:14px; }
+  .sheet .num { text-align:right; }
+  .sheet .new td { background:var(--tint); font-weight:600; }
+
+  .band { background:#fff; border-block:1px solid var(--line); padding:72px 0; }
+  .features { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 56px; margin-top:36px; }
+  .features > div { border-top:3px solid var(--green); padding-top:16px; }
+  .features p { color:var(--muted); margin-top:8px; }
+  .support { padding-top:72px; padding-bottom:72px; display:grid; grid-template-columns:1fr 1fr; gap:40px 56px; }
+  .support p { color:var(--muted); margin:14px 0 22px; }
+  .mail { font-size:1.15rem; font-weight:650; overflow-wrap:anywhere; }
+  .links { list-style:none; margin:14px 0 0; padding:0; }
+  .links li { border-bottom:1px solid var(--line); }
+  .links a { display:block; padding:13px 0; font-weight:600; }
+  footer { border-top:1px solid var(--line); padding:26px 0; color:var(--muted); font-size:15px; }
+  @media (max-width:760px) {
+    .hero { padding:32px 0 56px; }
+    .demo { grid-template-columns:1fr; gap:32px; margin-top:44px; }
+    .shadow { width:240px; margin:0 auto; }
+    .features,.support { grid-template-columns:1fr; }
+    .band,.support { padding-top:56px; padding-bottom:56px; }
+    .sheet th,.sheet td { padding:10px 12px; }
+    .sheet .opt { display:none; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Lion Mobile Apps</a>
+    <nav aria-label="Main">
+      <a href="#snapsheet">SnapSheet</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="intro">
+        <h1>Paper receipts in, expense sheets out.</h1>
+        <p>Lion Mobile Apps is a mobile app studio. Our flagship app, SnapSheet, uses AI to read your receipts and turn them into structured Excel and CSV files.</p>
+        <div class="actions">
+          <a class="button" href="#snapsheet">See what SnapSheet does</a>
+          <a href="#support">Get support</a>
+        </div>
+      </div>
+
+      <div class="demo">
+        <div class="shadow" role="img" aria-label="Example paper receipt from Corner Cafe for 18.36 US dollars, including 1.36 tax">
+          <div class="receipt" aria-hidden="true">
+            <b>CORNER CAFE</b>
+            <span class="date">12/03/2026</span>
+            <span class="row"><span>2 Flat white</span><span>9.00</span></span>
+            <span class="row"><span>1 Sandwich</span><span>8.00</span></span>
+            <span class="row sum"><span>Tax</span><span>1.36</span></span>
+            <span class="row total"><span>TOTAL USD</span><span>18.36</span></span>
+          </div>
+        </div>
+        <div class="sheet">
+          <table>
+            <caption>Example expense sheet</caption>
+            <thead>
+              <tr><th scope="col">Merchant</th><th scope="col">Date</th><th scope="col" class="opt">Category</th><th scope="col" class="num opt">Tax</th><th scope="col" class="num">Total</th><th scope="col" class="opt">Currency</th></tr>
+            </thead>
+            <tbody>
+              <tr class="new"><td>Corner Cafe</td><td>Dec 3</td><td class="opt">Meals</td><td class="num opt">1.36</td><td class="num">18.36</td><td class="opt">USD</td></tr>
+              <tr><td>City Taxi</td><td>Dec 2</td><td class="opt">Travel</td><td class="num opt">0.00</td><td class="num">24.50</td><td class="opt">USD</td></tr>
+              <tr><td>Paper &amp; Ink</td><td>Dec 1</td><td class="opt">Office</td><td class="num opt">2.40</td><td class="num">32.40</td><td class="opt">USD</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="snapsheet">
+    <div class="wrap">
+      <h2>What SnapSheet does</h2>
+      <div class="features">
+        <div>
+          <h3>Reads the receipt for you</h3>
+          <p>Add a receipt image and AI picks out the merchant, date, total, tax and currency.</p>
+        </div>
+        <div>
+          <h3>Keeps expenses organized</h3>
+          <p>Every receipt becomes a structured entry with a category and room for your own notes.</p>
+        </div>
+        <div>
+          <h3>Exports to Excel and CSV</h3>
+          <p>Take your expenses to your spreadsheet, your accountant or your bookkeeping software.</p>
+        </div>
+        <div>
+          <h3>Leaves you in control of your data</h3>
+          <p>Receipt images are kept in private, encrypted storage. You can delete your account and all receipt data from Settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="wrap support">
+      <div>
+        <h2>Support</h2>
+        <p>Have a question, a problem or a feature request? Email us. If something isn't working, include your device model and app version.</p>
+        <a class="mail" href="mailto:support@lionmobileapps.com?subject=SnapSheet%20support">support@lionmobileapps.com</a>
+      </div>
+      <div>
+        <h2>SnapSheet policies</h2>
+        <ul class="links">
+          <li><a href="snapsheet/privacy.html">Privacy Policy</a></li>
+          <li><a href="snapsheet/terms.html">Terms of Use</a></li>
+          <li><a href="snapsheet/privacy.html#delete-account">How to delete your account</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Lion Mobile Apps</div></footer>
+</body>
+</html>
